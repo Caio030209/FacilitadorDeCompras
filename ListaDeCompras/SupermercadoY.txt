@@ -1,0 +1,3 @@
+Produto: Arroz custa R$ 1990 (5kg)
+Produto: Feijão custa R$ 800 (1kg)
+Produto: Laranja custa R$ 2000 (5kg)
