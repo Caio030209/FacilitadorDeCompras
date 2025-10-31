@@ -7,6 +7,7 @@ C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.Ge
 C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.AssemblyInfoInputs.cache
 C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.AssemblyInfo.cs
 C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.csproj.CoreCompileInputs.cache
+C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.sourcelink.json
 C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.dll
 C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\refint\App.dll
 C:\Users\conta\Downloads\Facilitador\FacilitadorDeCompra\obj\Debug\net9.0\App.pdb
